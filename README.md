@@ -1,39 +1,21 @@
-# 未來實驗室 / Future Lab
+# Michael｜未來實驗室 / Future Lab
 
-**Michael｜硬體工程、AI Agent 工作流程與互動作品**
+我是 Michael，有硬體與系統整合工程背景。我在未來實驗室製作可以探索的 AI 自主世界、互動故事與 App，也把實務中用到的 AI Agent 工作流程整理成公開教材。
 
-我是 Michael。從硬體工程出發，我在未來實驗室分享 AI Agent 實作教材、AI 自主世界，以及自己開發的 App 和互動網站。
-
-I’m Michael, a hardware engineer building AI agent workflows, simulations with autonomous AI characters, and interactive apps.
+I’m Michael, a hardware and systems integration engineer. At Future Lab I build worlds inhabited by autonomous AI agents, interactive stories, and apps. I also publish hands-on guides to building AI agent workflows.
 
 [未來實驗室首頁](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme) · [Future Lab in English](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
-我協助團隊評估與導入 AI Agent，將重複性的資料整理、文件比對與事項追蹤，做成可使用、可驗收的工作流程。合作從一項具體任務開始，確認需求與交付成果後再擴大。
+## 正在做的作品 / What I’m building
 
-也開發學習工具、網站與互動產品。網站收錄實際畫面與作品狀態，方便先看成果，再決定是否洽談合作。
+- **AI 自主世界 / Autonomous AI Worlds** — 在雅特蘭提斯、古埃及與伊甸園觀察 AI 居民如何找資源、分工與建造。可以查看各世界的地圖、聚落與決策紀錄。[繁中](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds) · [English](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds)
+- **《回來以後》 / Interactive story** — 用 Lucy、Michael 或第三人稱視角探索未來世界的空間與故事。[進入故事 / Explore the story](https://mm7382.github.io/future-world/)
+- **AI Agent 實作 / AI agent workflows** — 從資料整理、文件比對到事項追蹤，把任務做成可重複使用、可驗收的工作流程。[公開教材 / Learning resources](https://mm7382.github.io/pec-ai-agent-training/learning.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
-## AI 居民能自己蓋房子嗎？ / Can two AI agents build a shelter?
+## App 與作品 / Apps and projects
 
-夏娃第一次搭棚失敗，補採木材後，才在世界時間 12:38 搭起共用遮蔽處。到了隔天，兩人有了兩座棚，四次飲水嘗試卻都失敗了。在未來實驗室可以看這輪的地圖、決策紀錄，以及另外兩個世界的聚落。
+- [易見](https://mm7382.github.io/work/yijian.html) · [2027 年度易經指南](https://mm7382.github.io/pec-ai-agent-training/yijian-app.html)
+- [時來－紫微](https://mm7382.github.io/pec-ai-agent-training/ziwei-app.html) · [排得好](https://mm7382.github.io/work/shiftok.html)
+- [古裝照片 AI 遊戲（Mac 本機測試版）](https://mm7382.github.io/work/costume-photo.html) · [完整作品集 / Portfolio](https://mm7382.github.io/)
 
-Eve’s first shelter failed. She gathered more wood and finished it at 12:38 in the simulation. By the next day there were two shelters, yet all four attempts to drink had failed. Explore the saved maps and decisions from Eden, Atlantis, and Ancient Egypt.
-
-[看三個 AI 世界](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds) · [Explore the worlds in English](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds)
-
-## 古裝照片 AI 遊戲
-
-![古裝照片遊戲實際介面，照片區為無人像占位圖](https://mm7382.github.io/assets/portfolio/costume/interface.png)
-
-可在相容 Mac 本機執行的古裝拍照體驗，目前為測試版，不需連接雲端 AI。
-
-[查看古裝照片作品與適用設備](https://mm7382.github.io/work/costume-photo.html?utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
-
-## 先看服務與作品
-
-- [AI Agent 公開實作教材](https://mm7382.github.io/pec-ai-agent-training/learning.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
-- [AI Agent 導入與工作流程設計服務](https://mm7382.github.io/pec-ai-agent-training/services.html)
-- [分類作品集：App、網站、遊戲與視覺成果](https://mm7382.github.io/)
-- [易見 App 作品介紹](https://mm7382.github.io/work/yijian.html)
-- [排得好：排班工具作品介紹](https://mm7382.github.io/work/shiftok.html)
-
-想討論一項工作是否適合導入 AI Agent？可從[服務頁](https://mm7382.github.io/pec-ai-agent-training/services.html)了解合作方式並聯絡我。
+[開發日誌 / Dev journal](https://mm7382.github.io/pec-ai-agent-training/journal.html) · [技術合作 / Get in touch](https://mm7382.github.io/pec-ai-agent-training/services.html)
