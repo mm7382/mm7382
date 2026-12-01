@@ -1,4 +1,4 @@
-# Michael Agent Lab
+# 未來實驗室 / Future Lab
 
 **App、互動網站與本機 AI 體驗作品**
 
@@ -7,6 +7,14 @@
 我協助團隊評估與導入 AI Agent，將重複性的資料整理、文件比對與事項追蹤，做成可使用、可驗收的工作流程。合作從一項具體任務開始，確認需求與交付成果後再擴大。
 
 也開發學習工具、網站與互動產品。網站收錄實際畫面與作品狀態，方便先看成果，再決定是否洽談合作。
+
+## AI 居民能自己蓋房子嗎？ / Can two AI agents build a shelter?
+
+夏娃第一次搭棚失敗，補採木材後，才在世界時間 12:38 搭起共用遮蔽處。到了隔天，兩人有了兩座棚，四次飲水嘗試卻都失敗了。在未來實驗室可以看這輪的地圖、決策紀錄，以及另外兩個世界的聚落。
+
+Eve’s first shelter failed. She gathered more wood and finished it at 12:38 in the simulation. By the next day there were two shelters, yet all four attempts to drink had failed. Explore the saved maps and decisions from Eden, Atlantis, and Ancient Egypt.
+
+[看三個 AI 世界](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds) · [Explore the worlds in English](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds)
 
 ## 古裝照片 AI 遊戲
 
