@@ -1,8 +1,12 @@
 # 未來實驗室 / Future Lab
 
-**App、互動網站與本機 AI 體驗作品**
+**Michael｜硬體工程、AI Agent 工作流程與互動作品**
 
-[進入個人網站，看實際作品與合作資訊 →](https://mm7382.github.io/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
+我是 Michael。從硬體工程出發，我在未來實驗室分享 AI Agent 實作教材、AI 自主世界，以及自己開發的 App 和互動網站。
+
+I’m Michael, a hardware engineer building AI agent workflows, simulations with autonomous AI characters, and interactive apps.
+
+[未來實驗室首頁](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme) · [Future Lab in English](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
 我協助團隊評估與導入 AI Agent，將重複性的資料整理、文件比對與事項追蹤，做成可使用、可驗收的工作流程。合作從一項具體任務開始，確認需求與交付成果後再擴大。
 
@@ -26,6 +30,7 @@ Eve’s first shelter failed. She gathered more wood and finished it at 12:38 in
 
 ## 先看服務與作品
 
+- [AI Agent 公開實作教材](https://mm7382.github.io/pec-ai-agent-training/learning.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 - [AI Agent 導入與工作流程設計服務](https://mm7382.github.io/pec-ai-agent-training/services.html)
 - [分類作品集：App、網站、遊戲與視覺成果](https://mm7382.github.io/)
 - [易見 App 作品介紹](https://mm7382.github.io/work/yijian.html)
