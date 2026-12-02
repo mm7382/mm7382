@@ -15,6 +15,7 @@ I’m Michael, a hardware and systems integration engineer. At Future Lab I buil
 ## 最近文章 / Recent writing
 
 - [One Brain, Many Agents: A reviewed memory shared by Claude Code and Codex](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 一個大腦給多個 AI 共用：MCP、審核閘門與四個月真實數字
+- ["Too many open files" on macOS: when an MCP server ate the file table](https://mm7382.github.io/pec-ai-agent-training/journal-mcp-server-file-descriptor-leak.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 背景 AI 小工具把系統檔案上限吃光
 - [Why Claude Code felt dumber than Codex (it wasn't the model)](https://mm7382.github.io/pec-ai-agent-training/journal-why-claude-code-felt-dumber.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 兩個 AI 表現差，原因在自己寫的規則檔
 - [Claude Code Writes, Codex Reviews: a two-agent workflow that doesn't fight](https://mm7382.github.io/pec-ai-agent-training/journal-claude-code-writes-codex-reviews.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 一個 AI 寫程式、另一個只負責驗收
 - [Where the Tokens Actually Go: Measuring a Claude Code session](https://mm7382.github.io/pec-ai-agent-training/journal-where-the-tokens-go.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 實測 AI 額度真正花在哪裡
