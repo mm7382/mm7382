@@ -15,6 +15,7 @@ I’m Michael, a hardware and systems integration engineer. At Future Lab I buil
 ## 最近文章 / Recent writing
 
 - [One Brain, Many Agents: A reviewed memory shared by Claude Code and Codex](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 一個大腦給多個 AI 共用：MCP、審核閘門與四個月真實數字
+- [Claude Code Writes, Codex Reviews: a two-agent workflow that doesn't fight](https://mm7382.github.io/pec-ai-agent-training/journal-claude-code-writes-codex-reviews.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 一個 AI 寫程式、另一個只負責驗收
 - [Where the Tokens Actually Go: Measuring a Claude Code session](https://mm7382.github.io/pec-ai-agent-training/journal-where-the-tokens-go.html?utm_source=github&utm_medium=referral&utm_campaign=profile_writing) — 實測 AI 額度真正花在哪裡
 
 ## App 與作品 / Apps and projects
