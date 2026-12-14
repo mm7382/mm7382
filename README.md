@@ -6,6 +6,16 @@ I’m Michael, a hardware and systems integration engineer. At Future Lab I buil
 
 [未來實驗室首頁](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme) · [Future Lab in English](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
+<!-- futurelab-pick -->
+## 你能預測 AI 的下一步嗎？ / Can you predict the next move?
+
+夏娃試了四次，為什麼還是喝不到水？先猜她下一步會做什麼，再對照伊甸園裡兩位 AI 居民的行動紀錄。
+
+Eve tried to drink four times. What got in her way? Make three predictions, then compare them with a saved run of two AI agents in Eden.
+
+[猜三題](https://mm7382.github.io/pec-ai-agent-training/eden-decision-replay.html?utm_source=github&utm_medium=referral&utm_campaign=eden_profile) · [Try the replay in English](https://mm7382.github.io/pec-ai-agent-training/eden-decision-replay-en.html?utm_source=github&utm_medium=referral&utm_campaign=eden_profile)
+<!-- /futurelab-pick -->
+
 ## 正在做的作品 / What I’m building
 
 - **AI 自主世界 / Autonomous AI Worlds** — 在雅特蘭提斯、古埃及與伊甸園觀察 AI 居民如何找資源、分工與建造。可以查看各世界的地圖、聚落與決策紀錄。[繁中](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds) · [English](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds)
