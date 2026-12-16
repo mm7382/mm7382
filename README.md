@@ -1,10 +1,20 @@
-# Michael｜未來實驗室 / Future Lab
+# Michael · Future Lab / 未來實驗室
 
-我是 Michael，有硬體與系統整合工程背景。我在未來實驗室製作可以探索的 AI 自主世界、互動故事與 App，也把實務中用到的 AI Agent 工作流程整理成公開教材。
+I’m a hardware and systems integration engineer. I build browser tools and hands-on guides for testing engineering ideas before they reach the bench.
 
-I’m Michael, a hardware and systems integration engineer. At Future Lab I build worlds inhabited by autonomous AI agents, interactive stories, and apps. I also publish hands-on guides to building AI agent workflows.
+我是 Michael，做硬體與系統整合。我把工作裡常遇到的工程問題，做成打開瀏覽器就能試的工具與教材。
 
-[未來實驗室首頁](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme) · [Future Lab in English](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
+## Start here: Why does the plug still catch? / 開孔夠大，插頭為什麼還會卡住？
+
+The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.10 mm. Try **Centre** and watch the clearance change to **0.50 mm**.
+
+開孔比插頭高 1 mm，上緣卻還是卡住 0.10 mm。按一下 **置中**，看看間隙怎麼變成 **0.50 mm**。
+
+[Try the 3D Connector Lab](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=en#fit=0,16.55,14.55,15.55,13.55,0,0.6) · [試玩 3D 接頭試裝台](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=zh-Hant#fit=0,16.55,14.55,15.55,13.55,0,0.6)
+
+*Illustrative geometry, not a production tolerance check. / 示範尺寸，不能代替量產公差驗證。*
+
+[Future Lab in English](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_readme) · [未來實驗室首頁](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
 <!-- futurelab-pick -->
 ## 你能預測 AI 的下一步嗎？ / Can you predict the next move?
@@ -21,7 +31,6 @@ Eve tried to drink four times. What got in her way? Make three predictions, then
 | 繁體中文 | English |
 | --- | --- |
 | [波形製造所](https://mm7382.github.io/pec-ai-agent-training/uwb-lab/) · 五道脈波，能把頻譜利用率調到 30% 嗎？ | [Pulse Studio](https://mm7382.github.io/pec-ai-agent-training/uwb-lab/?lang=en) · Tune five pulses by hand, then see how a genetic algorithm does. |
-| [3D 接頭試裝台](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=zh-Hant) · 開孔比插頭大，為什麼還會卡住？ | [3D Connector Lab](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=en) · Find the 0.1 mm clash, centre the plug and try again. |
 | [你是哪一種未來人？](https://mm7382.github.io/pec-ai-agent-training/journal-one-message.html) · 做七個選擇，拆開一封來自 2150 年的信。 | [What kind of future human are you?](https://mm7382.github.io/pec-ai-agent-training/journal-one-message-en.html) · Make seven choices and open a letter from 2150. |
 | [回來以後](https://mm7382.github.io/future-world/) · 初次見面，她為什麼問我還記不記得她？從三個視角讀完整故事。 | [Upon Returning](https://mm7382.github.io/future-world/en/) · Read the first two scenes through Michael’s and Lucy’s eyes. |
 
