@@ -10,7 +10,7 @@ The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.1
 
 開孔比插頭高 1 mm，上緣卻還是卡住 0.10 mm。按一下 **置中**，看看間隙怎麼變成 **0.50 mm**。
 
-[Try the 3D Connector Lab](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=en#fit=0,16.55,14.55,15.55,13.55,0,0.6) · [試玩 3D 接頭試裝台](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=zh-Hant#fit=0,16.55,14.55,15.55,13.55,0,0.6)
+[Try the 3D Connector Lab](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_connector_lab#fit=0,16.55,14.55,15.55,13.55,0,0.6) · [試玩 3D 接頭試裝台](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_connector_lab#fit=0,16.55,14.55,15.55,13.55,0,0.6)
 
 *Illustrative geometry, not a production tolerance check. / 示範尺寸，不能代替量產公差驗證。*
 
