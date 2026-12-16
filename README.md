@@ -1,6 +1,6 @@
-# Michael · Future Lab / 未來實驗室
+# Michael Chuang · Future Lab / 未來實驗室
 
-I’m a hardware and systems integration engineer. I build browser tools and hands-on guides for testing engineering ideas before they reach the bench.
+I’m Michael Chuang, the independent creator of [Future Lab](https://mm7382.github.io/pec-ai-agent-training/) and a hardware and systems integration engineer. I build browser tools and hands-on guides for testing engineering ideas before they reach the bench.
 
 我是 Michael，做硬體與系統整合。我把工作裡常遇到的工程問題，做成打開瀏覽器就能試的工具與教材。
 
