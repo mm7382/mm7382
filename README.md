@@ -16,6 +16,28 @@ The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.1
 
 [Future Lab in English](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_readme) · [未來實驗室首頁](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
+## Where would you put the Wi-Fi router? / 路由器該放哪裡？
+
+Does the best spot for one laptop also give the strongest signal in the room’s weakest spot? [Try the 5 GHz simulation](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en). Choose **Best router spot → Apply suggestion**, switch to **Room**, then run the search again.
+
+筆電收訊最強的位置，也能讓房間裡收訊最差的角落變好嗎？[打開 5 GHz 模擬客廳](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=zh-Hant)，按「找路由器最佳位置」並套用建議，切到「全室取樣」再找一次。
+
+<details>
+<summary>Compare the two results / 展開看兩次結果</summary>
+
+| Router / 路由器位置 | Laptop / 筆電 | Weakest of six / 六點中最弱 |
+| --- | ---: | ---: |
+| Right desk / 書桌右 | −23.7 dBm | −49.7 dBm |
+| Right console / 電視櫃右 | −46.1 dBm | −46.1 dBm |
+
+Moving to the TV console improves the weakest reading by 3.6 dB, but the laptop loses signal. These estimates cover five candidate positions in the default room. Check your own space with measurements.
+
+移到電視櫃右側，六點中最弱的訊號提高了 3.6 dB，筆電收訊卻變弱了。這是預設客廳五個候選位置的模擬結果，家裡的情況仍要實測。
+
+[Class worksheet](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/guide-en.html#classroom) · [課堂實驗單](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/guide.html#classroom)
+
+</details>
+
 <!-- futurelab-pick -->
 ## 你能預測 AI 的下一步嗎？ / Can you predict the next move?
 
