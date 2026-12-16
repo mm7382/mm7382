@@ -16,10 +16,18 @@ Eve tried to drink four times. What got in her way? Make three predictions, then
 [猜三題](https://mm7382.github.io/pec-ai-agent-training/eden-decision-replay.html?utm_source=github&utm_medium=referral&utm_campaign=eden_profile) · [Try the replay in English](https://mm7382.github.io/pec-ai-agent-training/eden-decision-replay-en.html?utm_source=github&utm_medium=referral&utm_campaign=eden_profile)
 <!-- /futurelab-pick -->
 
+## 互動新作 / Try the latest projects
+
+| 繁體中文 | English |
+| --- | --- |
+| [波形製造所](https://mm7382.github.io/pec-ai-agent-training/uwb-lab/) · 五道脈波，能把頻譜利用率調到 30% 嗎？ | [Pulse Studio](https://mm7382.github.io/pec-ai-agent-training/uwb-lab/?lang=en) · Tune five pulses by hand, then see how a genetic algorithm does. |
+| [3D 接頭試裝台](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=zh-Hant) · 開孔比插頭大，為什麼還會卡住？ | [3D Connector Lab](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=en) · Find the 0.1 mm clash, centre the plug and try again. |
+| [你是哪一種未來人？](https://mm7382.github.io/pec-ai-agent-training/journal-one-message.html) · 做七個選擇，拆開一封來自 2150 年的信。 | [What kind of future human are you?](https://mm7382.github.io/pec-ai-agent-training/journal-one-message-en.html) · Make seven choices and open a letter from 2150. |
+| [回來以後](https://mm7382.github.io/future-world/) · 初次見面，她為什麼問我還記不記得她？從三個視角讀完整故事。 | [Upon Returning](https://mm7382.github.io/future-world/en/) · Read the first two scenes through Michael’s and Lucy’s eyes. |
+
 ## 正在做的作品 / What I’m building
 
 - **AI 自主世界 / Autonomous AI Worlds** — 在雅特蘭提斯、古埃及與伊甸園觀察 AI 居民如何找資源、分工與建造。可以查看各世界的地圖、聚落與決策紀錄。[繁中](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds) · [English](https://mm7382.github.io/pec-ai-agent-training/worlds.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_worlds)
-- **《回來以後》 / Interactive story** — 用 Lucy、Michael 或第三人稱視角探索未來世界的空間與故事。[進入故事 / Explore the story](https://mm7382.github.io/future-world/)
 - **AI Agent 實作 / AI agent workflows** — 從資料整理、文件比對到事項追蹤，把任務做成可重複使用、可驗收的工作流程。[公開教材 / Learning resources](https://mm7382.github.io/pec-ai-agent-training/learning.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
 ## 最近文章 / Recent writing
