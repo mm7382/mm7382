@@ -19,7 +19,7 @@ The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.1
 ## Where would you put the Wi-Fi router? / 路由器該放哪裡？
 
 **[Can a 1 dB change flip the winner?](https://mm7382.github.io/pec-ai-agent-training/teaching/wifi-course.html) · [差 1 dB，冠軍會換人嗎？](https://mm7382.github.io/pec-ai-agent-training/teaching/wifi-course.html#zh)**  
-Download a 12-minute lesson in English or Traditional Chinese for Common Cartridge 1.1. Students test two seating plans and decide when to measure both router positions. 教師可下載三頁課程包，讓學生用模擬結果判斷哪次排名可能逆轉。
+Try the two seating plans in your browser or download the 12-minute lesson in English or Traditional Chinese. Common Cartridge 1.1 and Open edX Studio packages are available for empty test courses only. 先試兩種座位配置，再決定是否下載雙語教材。匯入請用空白測試課程，Studio 會覆寫整門課。
 
 Does the best spot for one laptop also give the strongest signal in the room’s weakest spot? [Try the 5 GHz simulation](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en). Choose **Best router spot → Apply suggestion**, switch to **Room**, then run the search again.
 
