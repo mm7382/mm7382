@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+<title id="title">Which two Wi-Fi sites work best together? / 兩台基地台，放哪兩處？</title>
+<desc id="desc">Weakest of five simulated readings in dBm. Each seat uses the stronger signal. Diagonal cells show a single access point. B wins alone. C and E win as a pair. / 五席各取較強訊號後比較最弱席。對角線為單台。單台選 B，雙台選 C 和 E。</desc>
+<g font-family="Inter,Arial,Noto Sans CJK TC,sans-serif">
+<rect x="0" y="0" width="900" height="640" rx="20" fill="#f6f5ef"/>
+<text x="32" y="43" font-size="18" fill="#106458" text-anchor="start" font-weight="750">WI-FI SIGNAL LAB     /     5 GHz</text>
+<text x="868" y="43" font-size="18" fill="#345760" text-anchor="end" font-weight="650">SIMULATION   ·   模擬值   /   dBm</text>
+<text x="32" y="94" font-size="36" fill="#142e37" text-anchor="start" font-weight="750">Weakest seat</text>
+<text x="297" y="94" font-size="26" fill="#142e37" text-anchor="start" font-weight="700">五席中最弱的訊號</text>
+<text x="867" y="92" font-size="18" fill="#106458" text-anchor="end" font-weight="500">Higher is better   數值越高越好 ↑</text>
+<text x="319" y="143" font-size="23" fill="#334e50" text-anchor="middle" font-weight="750">A</text>
+<text x="32" y="201" font-size="24" fill="#142e37" text-anchor="start" font-weight="750">A</text>
+<text x="72" y="187" font-size="21" fill="#142e37" text-anchor="start" font-weight="650">Left console</text>
+<text x="72" y="213" font-size="18" fill="#345760" text-anchor="start" font-weight="500">電視櫃左</text>
+<rect x="260" y="157" width="118" height="70" rx="10" fill="#e4e1d9"/>
+<text x="319" y="201" font-size="24" fill="#142e37" text-anchor="middle" font-weight="750">−49.17</text>
+<rect x="386" y="157" width="118" height="70" rx="10" fill="#e2eeea"/>
+<text x="445" y="201" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−46.07</text>
+<rect x="512" y="157" width="118" height="70" rx="10" fill="#e2eeea"/>
+<text x="571" y="201" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−46.60</text>
+<rect x="638" y="157" width="118" height="70" rx="10" fill="#97d7c2"/>
+<text x="697" y="201" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−40.51</text>
+<rect x="764" y="157" width="118" height="70" rx="10" fill="#97d7c2"/>
+<text x="823" y="201" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−40.51</text>
+<text x="445" y="143" font-size="23" fill="#334e50" text-anchor="middle" font-weight="750">B</text>
+<text x="32" y="279" font-size="24" fill="#142e37" text-anchor="start" font-weight="750">B</text>
+<text x="72" y="265" font-size="21" fill="#142e37" text-anchor="start" font-weight="650">Right console</text>
+<text x="72" y="291" font-size="18" fill="#345760" text-anchor="start" font-weight="500">電視櫃右</text>
+<rect x="386" y="235" width="118" height="70" rx="10" fill="#ffce79"/>
+<text x="445" y="279" font-size="24" fill="#142e37" text-anchor="middle" font-weight="750">−46.07</text>
+<rect x="512" y="235" width="118" height="70" rx="10" fill="#e2eeea"/>
+<text x="571" y="279" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−46.07</text>
+<rect x="638" y="235" width="118" height="70" rx="10" fill="#cee7de"/>
+<text x="697" y="279" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−42.55</text>
+<rect x="764" y="235" width="118" height="70" rx="10" fill="#cee7de"/>
+<text x="823" y="279" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−42.55</text>
+<text x="571" y="143" font-size="23" fill="#334e50" text-anchor="middle" font-weight="750">C</text>
+<text x="32" y="357" font-size="24" fill="#142e37" text-anchor="start" font-weight="750">C</text>
+<text x="72" y="343" font-size="21" fill="#142e37" text-anchor="start" font-weight="650">Coffee table</text>
+<text x="72" y="369" font-size="18" fill="#345760" text-anchor="start" font-weight="500">茶几</text>
+<rect x="512" y="313" width="118" height="70" rx="10" fill="#e4e1d9"/>
+<text x="571" y="357" font-size="24" fill="#142e37" text-anchor="middle" font-weight="750">−46.60</text>
+<rect x="638" y="313" width="118" height="70" rx="10" fill="#97d7c2"/>
+<text x="697" y="357" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−41.02</text>
+<rect x="764" y="313" width="118" height="70" rx="10" fill="#09594e"/>
+<text x="823" y="357" font-size="24" fill="white" text-anchor="middle" font-weight="750">−37.50</text>
+<text x="697" y="143" font-size="23" fill="#334e50" text-anchor="middle" font-weight="750">D</text>
+<text x="32" y="435" font-size="24" fill="#142e37" text-anchor="start" font-weight="750">D</text>
+<text x="72" y="421" font-size="21" fill="#142e37" text-anchor="start" font-weight="650">Right desk</text>
+<text x="72" y="447" font-size="18" fill="#345760" text-anchor="start" font-weight="500">書桌右</text>
+<rect x="638" y="391" width="118" height="70" rx="10" fill="#e4e1d9"/>
+<text x="697" y="435" font-size="24" fill="#142e37" text-anchor="middle" font-weight="750">−49.68</text>
+<rect x="764" y="391" width="118" height="70" rx="10" fill="#e2eeea"/>
+<text x="823" y="435" font-size="24" fill="#142e37" text-anchor="middle" font-weight="550">−49.68</text>
+<text x="823" y="143" font-size="23" fill="#334e50" text-anchor="middle" font-weight="750">E</text>
+<text x="32" y="513" font-size="24" fill="#142e37" text-anchor="start" font-weight="750">E</text>
+<text x="72" y="499" font-size="21" fill="#142e37" text-anchor="start" font-weight="650">Bookcase</text>
+<text x="72" y="525" font-size="18" fill="#345760" text-anchor="start" font-weight="500">書櫃頂</text>
+<rect x="764" y="469" width="118" height="70" rx="10" fill="#e4e1d9"/>
+<text x="823" y="513" font-size="24" fill="#142e37" text-anchor="middle" font-weight="750">−52.85</text>
+<rect x="260" y="403" width="8" height="125" rx="4" fill="#106458"/>
+<text x="288" y="425" font-size="23" fill="#142e37" text-anchor="start" font-weight="700">1 AP · B</text>
+<text x="288" y="467" font-size="23" fill="#142e37" text-anchor="start" font-weight="700">2 APs · C + E</text>
+<text x="288" y="511" font-size="31" fill="#106458" text-anchor="start" font-weight="800">+8.57 dB</text>
+<text x="32" y="576" font-size="18" fill="#142e37" text-anchor="start" font-weight="600">Diagonal = one AP. For a pair, take the stronger signal at each seat, then the weakest seat.</text>
+<text x="32" y="611" font-size="19" fill="#142e37" text-anchor="start" font-weight="500">對角線是單台。兩台時，每席先取兩者中較強的訊號，再看五席中最低的數值。</text>
+</g></svg>
