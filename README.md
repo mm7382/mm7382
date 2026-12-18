@@ -18,6 +18,47 @@ The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.1
 
 ## Where would you put the Wi-Fi router? / 路由器該放哪裡？
 
+**If you add a second access point, should the first one stay put? / 加一台基地台，原本那台要留在原位嗎？**
+
+At 5 GHz, the right end of the TV console wins with one access point (AP). Predict the best pair for the same five seats. Start at the desk, P3. [Try the console](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en#seat-5-1-3) or [try the bookcase](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en#seat-5-4-3).
+
+單台在五個候選位置中，放電視櫃右側能讓最弱的一席收訊最好。多一台後，你會把兩台放哪裡？先坐在書桌 P3，比較 [電視櫃右側](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=zh-Hant#seat-5-1-3) 和 [書櫃頂](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=zh-Hant#seat-5-4-3) 的 5 GHz 收訊。
+
+<details>
+<summary>Reveal all ten pairs and check the math / 展開十種配對與驗算</summary>
+
+![5 GHz simulated weakest seat. Single AP B −46.07 dBm. Pair C + E −37.50 dBm. / 五席最弱訊號，單台電視櫃右，雙台茶几加書櫃頂。](./wifi-pairs.svg)
+
+The **bookcase** ranks last alone. Pair it with the **coffee table** and it serves P3 and P5 while the table covers P1, P2 and P4. The weakest seat rises from −46.07 to −37.50 dBm. Keeping the first AP at B caps the best pair at −42.55 dBm. Which seat sets that limit?
+
+單台墊底的書櫃頂負責 P3、P5，茶几補上 P1、P2、P4，最弱席就從 −46.07 提升到 −37.50 dBm。如果堅持保留電視櫃右側的 B，最佳組合只能到 −42.55 dBm。是哪一席限制了結果？
+
+Each link simulates **one** AP. The comparison below combines independent estimates for P1–P5, assuming each seat can choose the stronger AP. It omits interference, roaming, load and backhaul. Check actual speeds on site.
+
+連結每次模擬一台。下方用五席各自選較強訊號的假設比較，未計干擾、漫遊、負載與回程。實際網速請現場量測。
+
+[Download the CSV / 下載資料](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/router-seats.csv) · Python 3 · Change "5" to "2.4" to repeat / 把 "5" 改為 "2.4" 再試一次
+
+```python
+import csv
+from itertools import combinations
+
+with open("router-seats.csv", encoding="utf-8") as f:
+    sites = {name: list(map(float, db)) for name, band, *db in csv.reader(f)
+             if band == "5"}
+
+for count in (1, 2):
+    results = []
+    for group in combinations(sites, count):
+        levels = [max(seat) for seat in zip(*(sites[g] for g in group))]
+        low = min(levels)
+        results.append((low, group, levels.index(low) + 1))
+    for low, group, seat in sorted(results, reverse=True):
+        print(f"{low:.2f} dBm  P{seat}  {' + '.join(group)}")
+```
+
+</details>
+
 **[Can a 1 dB change flip the winner?](https://mm7382.github.io/pec-ai-agent-training/teaching/wifi-course.html) · [差 1 dB，冠軍會換人嗎？](https://mm7382.github.io/pec-ai-agent-training/teaching/wifi-course.html#zh)**  
 Try the two seating plans in your browser or download the 12-minute lesson in English or Traditional Chinese. Common Cartridge 1.1 and Open edX Studio packages are available for empty test courses only. 先試兩種座位配置，再決定是否下載雙語教材。匯入請用空白測試課程，Studio 會覆寫整門課。
 
