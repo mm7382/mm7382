@@ -18,6 +18,48 @@ The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.1
 
 ## Where would you put the Wi-Fi router? / 路由器該放哪裡？
 
+**Can you lose two passing points without moving the router? / 路由器沒動，達標點也會少兩個嗎？**
+
+[Try spot ①](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/guide-en.html#offset-test). Expand the 1 cm test. Moving the router 1 cm right takes the count from 78 to 76 out of 80. Reset it. What if you move only the sampling grid 1 cm left instead?
+
+[試試位置 ①](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/guide.html#offset-test)，點開「試移 1 公分」。路由器向右移 1 公分，80 點中達標的從 78 減到 76。按「回到起點」。現在換你預測，如果只把全部 80 個取樣點往左移 1 公分，結果會怎樣？
+
+<details>
+<summary>Reveal the three grids and rerun the model · 展開三組取樣結果與驗算程式</summary>
+
+Points at or above −65 dBm in the same simulated room, at 5.18 GHz. Each row uses the same grid for both router positions.  
+同一個 5.18 GHz 模擬房間，每列固定一組取樣點，比較路由器移動前後達到 −65 dBm 的點數。
+
+| Grid / 取樣點 | Router ① / 原位 | ① → 1 cm / 右移 |
+| --- | ---: | ---: |
+| ← 1 cm / 左移 | 76 | 76 |
+| Original / 原位 | 78 | 76 |
+| → 1 cm / 右移 | 78 | 78 |
+
+At spot ①, shifting the grid left puts two points just below the threshold. The simulated signal at the stationary laptop stays the same. Keep sample locations fixed when comparing layouts.  
+路由器留在 ①，只把取樣點左移，最左欄第 2、7 點就落到門檻以下，固定筆電的模擬讀值沒變。比較兩種擺法時，記得在相同位置取樣。
+
+The browser moves the router. To shift the grid too, save this as `grid.mjs` in the root of [this project snapshot](https://github.com/mm7382/pec-ai-agent-training/tree/97e2eea31f876c8105e21efcf532d5eb48ce7fc1) and run `node grid.mjs`.  
+網頁能移動路由器。要連取樣點一起驗算，請下載上方專案版本，將下列程式存到根目錄後用 Node.js 執行。
+
+```js
+import { estimate, score } from './wifi-lab/planner.mjs'
+
+const wall = [{ a: [0.5, 0], b: [0.5, 1], kind: 'concrete', mm: 150 }]
+const room = [8, 6, wall, 1] // metres, 5.18 GHz
+function count(routerCm, gridCm) {
+  const tx = [(5496 + 10 * routerCm) / 8000, 0.5]
+  const marks = []
+  score(tx, ...room, marks)
+  return marks.filter(({ p: [x, y] }) =>
+    estimate(tx, [x + gridCm / 800, y], ...room).db >= -65
+  ).length
+}
+for (const cm of [-1, 0, 1]) console.log(cm, count(0, cm), count(1, cm))
+```
+
+</details>
+
 **If you add a second access point, should the first one stay put? / 加一台基地台，原本那台要留在原位嗎？**
 
 At 5 GHz, the right end of the TV console wins with one access point (AP). Predict the best pair for the same five seats. Start at the desk, P3. [Try the console](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en#seat-5-1-3) or [try the bookcase](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en#seat-5-4-3).
