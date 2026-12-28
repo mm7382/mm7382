@@ -14,6 +14,12 @@ The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.1
 
 *Illustrative geometry, not a production tolerance check. / 示範尺寸，不能代替量產公差驗證。*
 
+**Which RJ45 cutout goes on the drawing? / 面板圖上的 RJ45 要開哪種孔？**
+
+[Snap-in jack](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_rj45#part-9134542j0069) · [矩形卡扣款](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_rj45#part-9134542j0069) ↔ [Chassis connector](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_rj45#part-ne8fdx-p6-w) · [圓孔固定款](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_rj45#part-ne8fdx-p6-w). Open either part to check the source drawing or share that exact model. 點選料號即可核對圖面、分享單筆資料。
+
+[Get new Future Lab tools by email](https://mm7382.github.io/pec-ai-agent-training/journal.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_rj45#subscribe) · [免費訂閱未來實驗室電子報](https://mm7382.github.io/pec-ai-agent-training/journal.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_rj45#subscribe)
+
 [Future Lab in English](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_readme) · [未來實驗室首頁](https://mm7382.github.io/pec-ai-agent-training/index.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 
 ## Where would you put the Wi-Fi router? / 路由器該放哪裡？
