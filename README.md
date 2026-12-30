@@ -4,7 +4,27 @@ I’m Michael Chuang, the independent creator of [Future Lab](https://mm7382.git
 
 我是 Michael，做硬體與系統整合。我把工作裡常遇到的工程問題，做成打開瀏覽器就能試的工具與教材。
 
-## Start here: Why does the plug still catch? / 開孔夠大，插頭為什麼還會卡住？
+## Start here: Explore engineering in 3D / 從互動拆解看懂整台設備
+
+What happens inside an industrial computer, a humanoid robot, or an electric vehicle? Open a free, interactive teaching model in your browser and explore how its systems work together. No installation needed. These are educational models based on public references, not physical-product validation.
+
+不用工程背景，也能從外觀一路看進機器內部，理解整機的設計、感測、控制、供電與動力。這些是公開資料的教學模型，不是實機驗證。
+
+- [IPC Design Studio / 工業電腦設計室](https://mm7382.github.io/pec-ai-agent-training/ipc-exhibition.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_ipc_studio) · [繁中](https://mm7382.github.io/pec-ai-agent-training/ipc-exhibition.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_ipc_studio)
+- [Humanoid Robot Architecture Room / 人形機器人架構室](https://mm7382.github.io/work/optimus-3d.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_robot) · [繁中](https://mm7382.github.io/work/optimus-3d.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_robot)
+- [EV Design Studio / 電動車設計室](https://mm7382.github.io/work/ev-design-studio.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_ev) · [繁中](https://mm7382.github.io/work/ev-design-studio.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_ev)
+
+## New journal / 最新日誌
+
+[![Three ways of working: without AI, asking AI, and letting AI do the work (AI-generated character illustration).](https://mm7382.github.io/pec-ai-agent-training/assets/journal/ai-from-answers-to-action/three-ways.webp)](https://mm7382.github.io/pec-ai-agent-training/journal-ai-from-answers-to-action-en.html?utm_source=github&utm_medium=referral&utm_campaign=daily_journal)
+
+**Why do some people only get answers from AI while others actually build things?** My experience taking ideas for interactive design studios and turning them into digital projects with AI.
+
+[Read in English](https://mm7382.github.io/pec-ai-agent-training/journal-ai-from-answers-to-action-en.html?utm_source=github&utm_medium=referral&utm_campaign=daily_journal) · [同樣在用 AI，為什麼有些人只得到答案，有些人卻做出了作品？](https://mm7382.github.io/pec-ai-agent-training/journal-ai-from-answers-to-action.html?utm_source=github&utm_medium=referral&utm_campaign=daily_journal)
+
+[Free email updates / 免費訂閱新作品與日誌](https://mm7382.github.io/pec-ai-agent-training/journal.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_ipc_studio#subscribe)
+
+## Connector Lab: Why does the plug still catch? / 開孔夠大，插頭為什麼還會卡住？
 
 The opening is 1 mm taller than the plug, but the top edge still overlaps by 0.10 mm. Try **Centre** and watch the clearance change to **0.50 mm**.
 
