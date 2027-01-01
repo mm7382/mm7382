@@ -14,6 +14,15 @@ What happens inside an industrial computer, a humanoid robot, or an electric veh
 - [Humanoid Robot Architecture Room / 人形機器人架構室](https://mm7382.github.io/work/optimus-3d.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_robot) · [繁中](https://mm7382.github.io/work/optimus-3d.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_robot)
 - [EV Design Studio / 電動車設計室](https://mm7382.github.io/work/ev-design-studio.html?lang=en&utm_source=github&utm_medium=referral&utm_campaign=profile_ev) · [繁中](https://mm7382.github.io/work/ev-design-studio.html?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=profile_ev)
 
+### More interactive research previews / 更多互動研究與開發預覽
+
+These are free educational simulations and ongoing research, not completed physical-product tests. / 以下為免費教學模擬及研究中的預覽，並非已完成的實機驗證。
+
+- [Exoskeleton Research Studio / 外骨骼機器人研究室](https://mm7382.github.io/pec-ai-agent-training/exoskeleton-research-preview.html?lang=en) · [繁中](https://mm7382.github.io/pec-ai-agent-training/exoskeleton-research-preview.html?lang=zh-Hant)
+- [AI Server Design Studio / AI 伺服器設計室](https://mm7382.github.io/pec-ai-agent-training/ai-server-preview.html?lang=en) · [繁中](https://mm7382.github.io/pec-ai-agent-training/ai-server-preview.html?lang=zh-Hant)
+- [Smart Glasses Design Studio / 智慧眼鏡設計室](https://mm7382.github.io/pec-ai-agent-training/smart-glasses-preview.html#en) · [繁中](https://mm7382.github.io/pec-ai-agent-training/smart-glasses-preview.html)
+- [Volumetric Projection Studio / 3D 立體投影設計室](https://mm7382.github.io/pec-ai-agent-training/volumetric-projection-preview/index.html?lang=en) · [繁中](https://mm7382.github.io/pec-ai-agent-training/volumetric-projection-preview/index.html?lang=zh-Hant)
+
 ## New journal / 最新日誌
 
 [![Three ways of working: without AI, asking AI, and letting AI do the work (AI-generated character illustration).](https://mm7382.github.io/pec-ai-agent-training/assets/journal/ai-from-answers-to-action/three-ways.webp)](https://mm7382.github.io/pec-ai-agent-training/journal-ai-from-answers-to-action-en.html?utm_source=github&utm_medium=referral&utm_campaign=daily_journal)
