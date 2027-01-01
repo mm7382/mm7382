@@ -25,6 +25,8 @@ These are free educational simulations and ongoing research, not completed physi
 
 ## New journal / 最新日誌
 
+- [2027: I Think This Is the Dawn of the Robot Era](https://mm7382.github.io/pec-ai-agent-training/journal-robot-era-2027-en.html) · [2027，我覺得是機器人元年](https://mm7382.github.io/pec-ai-agent-training/journal-robot-era-2027.html) — My personal prediction for robotics, and what a simulated grasp failure and retry can teach us. / 我的個人趨勢觀察，從模擬抓取失敗與重試思考機器人的未來。
+
 [![Three ways of working: without AI, asking AI, and letting AI do the work (AI-generated character illustration).](https://mm7382.github.io/pec-ai-agent-training/assets/journal/ai-from-answers-to-action/three-ways.webp)](https://mm7382.github.io/pec-ai-agent-training/journal-ai-from-answers-to-action-en.html?utm_source=github&utm_medium=referral&utm_campaign=daily_journal)
 
 **Why do some people only get answers from AI while others actually build things?** My experience taking ideas for interactive design studios and turning them into digital projects with AI.
